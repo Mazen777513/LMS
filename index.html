@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" dir="rtl" style="overflow-x: hidden;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LMS || الصفحة الرئيسية</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Font Awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alkalami&family=Almarai:wght@300;400;700;800&family=Archivo+Black&family=Atomic+Age&family=Beiruti:wght@200..900&family=Cairo:wght@200..1000&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Marhey:wght@300..700&display=swap" rel="stylesheet">
+  
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+</head>
+<body>
+
+    <!-- ========== Start NavBar Section ==========  -->   
+    <nav class="bg-white border-gray-200 dark:bg-gray-900 drop-shadow-md sticky top-0 z-100">
+      <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+      <a href="index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+          <img src="https://flowbite.com/docs/images/logo.svg" class="h-8" alt="Logo" />
+          <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">المنصة التعليمية</span>
+      </a>
+      <div class="flex items-center md:order-2 space-x-1 md:space-x-0 rtl:space-x-reverse">
+          <button type="button" data-dropdown-toggle="language-dropdown-menu" class="inline-flex items-center font-medium justify-center px-4 py-2 text-sm text-gray-900 dark:text-white rounded-lg cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-700 dark:hover:text-white">
+            <svg class="w-5 h-5 rounded-full me-3" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 3900 3900"><path fill="#b22234" d="M0 0h7410v3900H0z"/><path d="M0 450h7410m0 600H0m0 600h7410m0 600H0m0 600h7410m0 600H0" stroke="#fff" stroke-width="300"/><path fill="#3c3b6e" d="M0 0h2964v2100H0z"/><g fill="#fff"><g id="d"><g id="c"><g id="e"><g id="b"><path id="a" d="M247 90l70.534 217.082-184.66-134.164h228.253L176.466 307.082z"/><use xlink:href="#a" y="420"/><use xlink:href="#a" y="840"/><use xlink:href="#a" y="1260"/></g><use xlink:href="#a" y="1680"/></g><use xlink:href="#b" x="247" y="210"/></g><use xlink:href="#c" x="494"/></g><use xlink:href="#d" x="988"/><use xlink:href="#c" x="1976"/><use xlink:href="#e" x="2470"/></g></svg>
+            اللغات (US)
+          </button>
+          <!-- Dropdown -->
+          <div class="z-50 hidden my-4 text-base list-none bg-white divide-y divide-gray-100 rounded-lg shadow-sm dark:bg-gray-700" id="language-dropdown-menu">
+            <ul class="py-2 font-medium" role="none">
+              <li>
+                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-600 dark:hover:text-white" role="menuitem">
+                  <div class="inline-flex items-center">
+                    <svg aria-hidden="true" class="h-3.5 w-3.5 rounded-full me-2" xmlns="http://www.w3.org/2000/svg" id="flag-icon-css-us" viewBox="0 0 512 512"><g fill-rule="evenodd"><g stroke-width="1pt"><path fill="#bd3d44" d="M0 0h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0z" transform="scale(3.9385)"/><path fill="#fff" d="M0 10h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0zm0 20h247v10H0z" transform="scale(3.9385)"/></g><path fill="#192f5d" d="M0 0h98.8v70H0z" transform="scale(3.9385)"/><path fill="#fff" d="M8.2 3l1 2.8H12L9.7 7.5l.9 2.7-2.4-1.7L6 10.2l.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8H45l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7L74 8.5l-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9L92 7.5l1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm-74.1 7l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7H65zm16.4 0l1 2.8H86l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm-74 7l.8 2.8h3l-2.4 1.7.9 2.7-2.4-1.7L6 24.2l.9-2.7-2.4-1.7h3zm16.4 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8H45l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9L92 21.5l1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm-74.1 7l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7H65zm16.4 0l1 2.8H86l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm-74 7l.8 2.8h3l-2.4 1.7.9 2.7-2.4-1.7L6 38.2l.9-2.7-2.4-1.7h3zm16.4 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8H45l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9L92 35.5l1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm-74.1 7l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7H65zm16.4 0l1 2.8H86l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm-74 7l.8 2.8h3l-2.4 1.7.9 2.7-2.4-1.7L6 52.2l.9-2.7-2.4-1.7h3zm16.4 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8H45l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9L92 49.5l1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm-74.1 7l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7H65zm16.4 0l1 2.8H86l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm-74 7l.8 2.8h3l-2.4 1.7.9 2.7-2.4-1.7L6 66.2l.9-2.7-2.4-1.7h3zm16.4 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8H45l-2.4 1.7 1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9zm16.4 0l1 2.8h2.8l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h3zm16.5 0l.9 2.8h2.9l-2.3 1.7.9 2.7-2.4-1.7-2.3 1.7.9-2.7-2.4-1.7h2.9zm16.5 0l.9 2.8h2.9L92 63.5l1 2.7-2.4-1.7-2.4 1.7 1-2.7-2.4-1.7h2.9z" transform="scale(3.9385)"/></g></svg>              
+                    إنجليزي (US)
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-600 dark:hover:text-white" role="menuitem">
+                  <div class="inline-flex items-center">
+                    <svg class="h-3.5 w-3.5 rounded-full me-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" id="flag-icon-css-de" viewBox="0 0 512 512"><path fill="#ffce00" d="M0 341.3h512V512H0z"/><path d="M0 0h512v170.7H0z"/><path fill="#d00" d="M0 170.7h512v170.6H0z"/></svg>
+                    ألماني (DE)
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-600 dark:hover:text-white" role="menuitem">
+                  <div class="inline-flex items-center">
+                    <svg class="h-3.5 w-3.5 rounded-full me-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" id="flag-icon-css-it" viewBox="0 0 512 512"><g fill-rule="evenodd" stroke-width="1pt"><path fill="#fff" d="M0 0h512v512H0z"/><path fill="#009246" d="M0 0h170.7v512H0z"/><path fill="#ce2b37" d="M341.3 0H512v512H341.3z"/></g></svg>              
+                    إيطالي(IT)
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-600 dark:hover:text-white" role="menuitem">
+                  <div class="inline-flex items-center">
+                    <svg class="h-3.5 w-3.5 rounded-full me-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="flag-icon-css-cn" viewBox="0 0 512 512"><defs><path id="a" fill="#ffde00" d="M1-.3L-.7.8 0-1 .6.8-1-.3z"/></defs><path fill="#de2910" d="M0 0h512v512H0z"/><use width="30" height="20" transform="matrix(76.8 0 0 76.8 128 128)" xlink:href="#a"/><use width="30" height="20" transform="rotate(-121 142.6 -47) scale(25.5827)" xlink:href="#a"/><use width="30" height="20" transform="rotate(-98.1 198 -82) scale(25.6)" xlink:href="#a"/><use width="30" height="20" transform="rotate(-74 272.4 -114) scale(25.6137)" xlink:href="#a"/><use width="30" height="20" transform="matrix(16 -19.968 19.968 16 256 230.4)" xlink:href="#a"/></svg>
+                    ياباني (繁體)
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <button data-collapse-toggle="navbar-language" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-language" aria-expanded="false">
+            <span class="sr-only">Open main menu</span>
+            <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+            </svg>
+        </button>
+      </div>
+      <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-language">
+        <ul class="flex flex-col md:items-center font-medium p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
+          <li>
+            <a href="index.html" class="block py-2 px-3 text-white bg-blue-700 rounded-sm md:bg-transparent md:text-blue-700 md:p-0 md:dark:text-blue-500" aria-current="page">الصفحة الرئيسية</a>
+          </li>
+          <li>
+            <a href="course.html" class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">الكورسات</a>
+          </li>
+          <li>
+            <a href="#" class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">كافة الخدمات</a>
+          </li>
+          <li>
+            <a href="post.html" class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">المدونة</a>
+          </li>
+          <li>
+            <a href="#" class="block py-2 px-3 md:p-0 text-gray-900 rounded-sm hover:bg-gray-100 md:hover:bg-transparent md:hover:text-blue-700 dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">اتصل بنا</a>
+          </li>
+          <li class="mr-2">
+          <button id="theme-toggle" type="button" class="text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none rounded-lg text-sm p-2.5">
+          <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+          <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+          </button>
+        </li>
+        </ul>
+      </div>
+      </div>
+    </nav>
+   <!-- ========== End NavBar Section ==========  -->  
+  
+   <!-- ========== Start Hero Section ==========  -->   
+
+  <section class="hero bg-linear-to-l p-10 from-slate-50 to-blue-100 dark:bg-linear-to-l dark:from-slate-950 dark:to-slate-950">
+      <div class="max-w-screen-xl flex flex-col-reverse md:flex-row mx-auto">
+          <div class="w-full md:w-1/2 hero-info flex flex-col justify-center">
+            <h1 class="text-blue-600 text-4xl font-bold leading-11 mb-1 dark:text-white text-center md:text-right px-2.5">المنصة التعليمية المتكاملة لتعليم البرمجة والعلوم التقنية</h1>
+            <h2 class="text-red-500 text-3xl font-bold leading-14 mb-1 text-center md:text-right md:px-2.5">برمجة - غرافيك ديزاين - تسويق </h2>
+            <p class="w-full md:w-[85%] leading-7 dark:text-white text-center md:text-right px-2.5 text-lg">يعمل التدريب على التكنولوجيا على سد الفجوة بين النظرية والتطبيق، وتعزيز الفهم العميق لكيفية تسخير التكنولوجيا لتعزيز تجربة التدريس والتعلم. كما يمكننا الجذم، بأن التدريب على استخدام التكنولوجيا هو بمثابة بوصلة تساعد المعلمين على التنقل في المشهد المتغير باستمرار للتكنولوجيا التعليمية.</p>
+            <div class="mt-6 flex justify-center md:justify-start gap-2">
+                <a href="" class="btn">تواصل معنا</a>
+                <a href="" class="btn">اشترك الآن </a>
+            </div>
+        </div>
+          <div class="w-full md:w-1/2 hero-img flex justify-center md:justify-end relative">
+            <img src="assets/images/dots.svg" width="150px" class="absolute right-0 top-[150px] animate-pulse opacity-100 dark:hidden hidden md:flex" alt="img">
+            <img src="assets/images/hero-img.png" class="w-[100%] md:w-[70%]" alt="hero_img">
+            <img src="assets/images/arrow-red.svg" width="150px" class="absolute bottom-0 left-0 opacity-60 img-translate hidden md:flex" alt="img">
+          </div>
+      </div>
+      
+    </section>
+
+
+    <!-- ========== End Hero Section ==========  -->   
+
+
+    <!-- ========== Start Features Section ==========  -->   
+       <section class="features pt-7 pb-10 dark:bg-slate-800 ">
+        <h1 class="text-center text-4xl text-blue-500 font-bold mb-6 dark:text-white">كافة الميزات</h1>
+        <p class="text-center w-[90%] md:w-[65%] mx-auto dark:text-white text-lg">نؤمن دائماً بان الإستمرار في القمة للكيانات التجارية يتطلب الكثير من التطوير الدائم في الفكر , في المنهجية , في النظم العامة , في الخدمات المقدمة , في طريقة العرض , لذلك تعمل تقنية دائماً بشكل متطور بفكر ومنهجية ومجموعة من النظم الإدارية والخدمات الحديثة والمتطورة التي تسعى دائماً لهدفها في كتابة الثقافة الإلكترونية الحديثة والوصول بها لقمة مقدمي الخدمات إقليمياً وعالمياً .</p>
+        <div class="max-w-screen-xl mx-auto boxes grid grid-cols-1 md:grid-cols-4 gap-8 p-4 mt-6">
+            <div class="box text-center border p-6 bg-gray-100 dark:bg-slate-800 rounded-[10px] cursor-pointer hover:translate-1 transition-all ease-in-out" style="box-shadow: 2px 2px 3px red , -1px -1px 3px blue;">
+             <i class="fa-solid fa-clock text-4xl mb-8 dark:text-white"></i> 
+              <h3 class="text-3xl mb-2.5 dark:text-white">أهمية الوقت</h3>
+              <p class="dark:text-white text-lg">فرصة تحديث المعلومات أو المحتوى التعليمي بشكل مستمر، مما يضمن تجدده وتطوره باستمرار ومناسبته للطلاب واحتياجاتهم. توفر المنصات التعليمية بيئة تعليمية آمنة ومرنة للمتعلم والمعلم على حد سواء.</p>
+          </div>
+            <div class="box text-center border p-6 bg-gray-100 dark:bg-slate-800 rounded-[10px] cursor-pointer hover:translate-1 transition-all ease-in-out" style="box-shadow: 2px 2px 3px red , -1px -1px 3px blue;">
+               <i class="fa-solid fa-person-chalkboard text-4xl mb-8 dark:text-white"></i>
+              <h3 class="text-3xl mb-2.5 dark:text-white">أحدث أساليب التعليم</h3> 
+              <p class="dark:text-white text-lg">فرصة تحديث المعلومات أو المحتوى التعليمي بشكل مستمر، مما يضمن تجدده وتطوره باستمرار ومناسبته للطلاب واحتياجاتهم. توفر المنصات التعليمية بيئة تعليمية آمنة ومرنة للمتعلم والمعلم على حد سواء.</p>
+          </div>
+            <div class="box text-center border p-6 bg-gray-100 dark:bg-slate-800 rounded-[10px] cursor-pointer hover:translate-1 transition-all ease-in-out" style="box-shadow: 2px 2px 3px red , -1px -1px 3px blue;">
+              <i class="fa-solid fa-chart-simple text-4xl mb-8 dark:text-white"></i>
+              <h3 class="text-3xl mb-2.5 dark:text-white">تعليم إلكتروني شامل </h3>
+              <p class="dark:text-white text-lg">فرصة تحديث المعلومات أو المحتوى التعليمي بشكل مستمر، مما يضمن تجدده وتطوره باستمرار ومناسبته للطلاب واحتياجاتهم. توفر المنصات التعليمية بيئة تعليمية آمنة ومرنة للمتعلم والمعلم على حد سواء.</p>
+          </div>
+            <div class="box text-center border p-6 bg-gray-100 dark:bg-slate-800 rounded-[10px] cursor-pointer hover:translate-1 transition-all ease-in-out" style="box-shadow: 2px 2px 3px red , -1px -1px 3px blue;">
+              <i class="fa-solid fa-microscope text-4xl mb-8 dark:text-white"></i>
+              <h3 class="text-3xl mb-2.5 dark:text-white">متابعة الطلاب</h3>
+              <p class="dark:text-white text-lg">فرصة تحديث المعلومات أو المحتوى التعليمي بشكل مستمر، مما يضمن تجدده وتطوره باستمرار ومناسبته للطلاب واحتياجاتهم. توفر المنصات التعليمية بيئة تعليمية آمنة ومرنة للمتعلم والمعلم على حد سواء.</p>
+          </div>
+        </div>
+       </section>
+    <!-- ========== End Features Section ==========  -->  
+
+    <!-- ========== Start category Section ==========  -->   
+
+     <section class="bg-gray-100 dark:bg-slate-700 pt-7 pb-10">
+        <h3 class="text-center text-4xl text-blue-500 font-bold mb-6 dark:text-white"> أفضل الكورسات التعليمية</h3>
+        <p class="text-center w-[90%] md:w-[65%] mx-auto dark:text-white text-lg">فرصة تحديث المعلومات أو المحتوى التعليمي بشكل مستمر، مما يضمن تجدده وتطوره باستمرار ومناسبته للطلاب واحتياجاتهم. توفر المنصات التعليمية بيئة تعليمية آمنة ومرنة للمتعلم والمعلم على حد سواء.</p>
+          <div class="max-w-screen-xl mx-auto grid grid-cols-2 md:grid-cols-4 categories gap-6 mt-10 p-4">
+            <div class="category-course flex items-center justify-between bg-gray-200 dark:bg-slate-800 dark:text-white p-2 rounded-md mt-8 cursor-pointer hover:translate-1 transition-all ease-in-out">
+              <h3 class="text-xl font-semibold">تصميم مواقع</h3>
+              <img src="assets/images/web-design.jpg" class="rounded-full  border-2 border-blue-400" alt="img" width="50%">
+            </div>
+            <div class="category-course flex items-center justify-between bg-gray-200 dark:bg-slate-800 dark:text-white p-2 rounded-md mt-8 cursor-pointer hover:translate-1 transition-all ease-in-out">
+              <h3 class="text-xl font-semibold">تصميم مواقع</h3>
+              <img src="assets/images/web-design.jpg" class="rounded-full  border-2 border-blue-400" alt="img" width="50%">
+            </div>
+            <div class="category-course flex items-center justify-between bg-gray-200 dark:bg-slate-800 dark:text-white p-2 rounded-md mt-8 cursor-pointer hover:translate-1 transition-all ease-in-out">
+              <h3 class="text-xl font-semibold">تصميم مواقع</h3>
+              <img src="assets/images/web-design.jpg" class="rounded-full  border-2 border-blue-400" alt="img" width="50%">
+            </div>
+            <div class="category-course flex items-center justify-between bg-gray-200 dark:bg-slate-800 dark:text-white p-2 rounded-md mt-8 cursor-pointer hover:translate-1 transition-all ease-in-out">
+              <h3 class="text-xl font-semibold">تصميم مواقع</h3>
+              <img src="assets/images/web-design.jpg" class="rounded-full  border-2 border-blue-400" alt="img" width="50%">
+            </div>
+            <div class="category-course flex items-center justify-between bg-gray-200 dark:bg-slate-800 dark:text-white p-2 rounded-md mt-8 cursor-pointer hover:translate-1 transition-all ease-in-out">
+              <h3 class="text-xl font-semibold">تصميم مواقع</h3>
+              <img src="assets/images/web-design.jpg" class="rounded-full  border-2 border-red-400" alt="img" width="50%">
+            </div>
+            <div class="category-course flex items-center justify-between bg-gray-200 dark:bg-slate-800 dark:text-white p-2 rounded-md mt-8 cursor-pointer hover:translate-1 transition-all ease-in-out">
+              <h3 class="text-xl font-semibold">تصميم مواقع</h3>
+              <img src="assets/images/web-design.jpg" class="rounded-full  border-2 border-red-400" alt="img" width="50%">
+            </div>
+            <div class="category-course flex items-center justify-between bg-gray-200 dark:bg-slate-800 dark:text-white p-2 rounded-md mt-8 cursor-pointer hover:translate-1 transition-all ease-in-out">
+              <h3 class="text-xl font-semibold">تصميم مواقع</h3>
+              <img src="assets/images/web-design.jpg" class="rounded-full  border-2 border-red-400" alt="img" width="50%">
+            </div>
+            <div class="category-course flex items-center justify-between bg-gray-200 dark:bg-slate-800 dark:text-white p-2 rounded-md mt-8 cursor-pointer hover:translate-1 transition-all ease-in-out">
+              <h3 class="text-xl font-semibold">تصميم مواقع</h3>
+              <img src="assets/images/web-design.jpg" class="rounded-full  border-2 border-red-400" alt="img" width="50%">
+            </div>
+          </div> 
+     </section>
+
+     <!-- ========== End Category Section ==========  -->   
+     
+
+     <!-- ========== Start About Section ==========  -->   
+     <section class="py-[55px] md:py-[90px] about-right" style="background-image: url(assets/images/hero-bg.jpg); background-size: cover; background-position: center;">
+        <div class="max-w-screen-xl mx-auto grid md:grid-cols-2">
+          <div class="about-right">
+            <h2 class="text-4xl text-center text-blue-500 font-bold mb-5">لماذا المنصة التعليمية ؟</h2>
+            <p class="text-xl text-center md:text-right w-[90%] mx-auto leading-8 mb-6 md:mr-0">
+              المنصة العربية الأولى التي توفر أفضل المعلمين والمعلمات لتقديم الدروس الخاصة للطلاب والطالبات في منطقة الخليج العربي بأسعار منافسة، ومرونة عالية تتيح إمكانية تغيير المعلمين واختيار الأوقات المناسبة للحصول على الدروس الخاصة بما يحقق التفوق العلمي للطلاب والطالبات في مسيرتهم التعليمية.
+            </p>
+              <ul class="flex flex-col items-center md:items-start">
+                <li class="bg-gray-100 w-[70%] p-2.5 mb-5">
+                  <i class="fa-regular fa-square-check text-2xl text-blue-500"></i>
+                  <span class="text-xl">تدريب وتوجيه مهني مستمر.</span>
+                </li>
+                <li class="bg-gray-100 w-[70%] p-2.5 mb-5">
+                  <i class="fa-regular fa-square-check text-2xl text-blue-500"></i>
+                  <span class="text-xl">محتوى اثرائي لتجربة تعلم متميزة.</span>
+                </li>
+                <li class="bg-gray-100 w-[70%] p-2.5 mb-5">
+                  <i class="fa-regular fa-square-check text-2xl text-blue-500"></i>
+                  <span class="text-xl">خبرة لأكثر من 23 عام في كافة المجالات التعليمية.</span>
+                </li>
+              </ul>
+
+              <div class="flex justify-center md:justify-start">
+              <button class="text-xl bg-blue-500 py-3 px-5 mt-3 rounded-md text-white cursor-pointer">للمزيد انقر هنا</button>
+              </div>
+            </div>
+          <div class="about-left md:grid grid-cols-2 gap-2 hidden">
+            <img src="assets/images/about-1.jpeg" class="rounded-xl" alt="img">
+            <img src="assets/images/about2.png" class="mt-[135px]" alt="img">
+          </div>
+        </div>
+       </section>
+          <!-- ========== End About Section ==========  -->  
+
+          <!-- ========== Start Courses Section ==========  --> 
+
+       <section class="courses bg-gray-200 dark:bg-slate-700 py-12 px-4">
+  <h3 class="text-center text-4xl text-blue-500 font-bold mb-6 dark:text-white">
+    الكورسات المتوفرة
+  </h3>
+  <p class="text-center w-[90%] md:w-[65%] mx-auto dark:text-white text-lg">
+    ستجد هنا كورسات و دورات مجانية أون لاين (منها دورات عربية أون لاين) وأخرى مدفوعة تغطي مواضيع مختلفة مثل دورات تطوير الذات ودورات العمل الحر والبرمجة ودورات ...
+  </p>
+
+  <div class="swiper max-w-screen-xl mx-auto relative">
+    <div class="courses swiper-wrapper mt-10 md:p-0">
+
+      <!-- الكورس 1 -->
+      <div class="swiper-slide">
+        <div class="relative course bg-white dark:bg-slate-900 rounded-md overflow-hidden transform transition-transform duration-500 ease-in-out hover:-translate-y-2">
+          <div class="absolute bg-red-500 dark:bg-blue-500 px-2 py-1 rounded-md text-white font-semibold">
+            البرمجة
+          </div>
+          <div class="course-img w-full h-[200px]">
+            <img src="assets/images/courses/PHP.webp" class="w-full h-full object-cover" alt="img">
+          </div>
+          <div class="course-info p-2">
+            <h3 class="text-2xl font-bold dark:text-white text-center my-2">
+              كورس برمجة لغة PHP
+            </h3>
+            <p class="text-lg dark:text-white">
+              تعد لغة PHP من أهم لغات البرمجة في تطوير الويب، إذ تمثل حجر الأساس الذي بنيت عليه ملايين المواقع الإلكترونية حول العالم، بما في ذلك منصات كبرى مثل Facebook
+            </p>
+            <div class="price dark:text-white text-2xl font-semibold mt-5">
+              <span>السعر: 50 $</span>
+            </div>
+            <a href="course.html" class="w-full block text-center text-lg font-semibold bg-red-500 dark:bg-blue-500 py-3 px-3 mt-3 rounded-md text-white cursor-pointer">
+              تفاصيل أكثر
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- الكورس 2 -->
+      <div class="swiper-slide">
+        <div class="relative course bg-white dark:bg-slate-900 rounded-md overflow-hidden transform transition-transform duration-500 ease-in-out hover:-translate-y-2">
+          <div class="absolute bg-red-500 dark:bg-blue-500 px-2 py-1 rounded-md text-white font-semibold">
+            التصميم
+          </div>
+          <div class="course-img w-full h-[200px]">
+            <img src="assets/images/courses/ps&pr.webp" class="w-full h-full object-cover" alt="img">
+          </div>
+          <div class="course-info p-2">
+            <h3 class="text-2xl font-bold dark:text-white text-center my-2">
+              كورس الفوتوشوب و المونتاج
+            </h3>
+            <p class="text-lg dark:text-white">
+              تعد لغة PHP من أهم لغات البرمجة في تطوير الويب، إذ تمثل حجر الأساس الذي بنيت عليه ملايين المواقع الإلكترونية حول العالم، بما في ذلك منصات كبرى مثل Facebook
+            </p>
+            <div class="price dark:text-white text-2xl font-semibold mt-5">
+              <span>السعر: 70 $</span>
+            </div>
+            <a href="course.html" class="w-full block text-center text-lg font-semibold bg-red-500 dark:bg-blue-500 py-3 px-3 mt-3 rounded-md text-white cursor-pointer">
+              تفاصيل أكثر
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- الكورس 3 -->
+      <div class="swiper-slide">
+        <div class="relative course bg-white dark:bg-slate-900 rounded-md overflow-hidden transform transition-transform duration-500 ease-in-out hover:-translate-y-2">
+          <div class="absolute bg-red-500 dark:bg-blue-500 px-2 py-1 rounded-md text-white font-semibold">
+            التسويق الالكتروني
+          </div>
+          <div class="course-img w-full h-[200px]">
+            <img src="assets/images/courses/maeketing.png" class="w-full h-full object-cover" alt="img">
+          </div>
+          <div class="course-info p-2">
+            <h3 class="text-2xl font-bold dark:text-white text-center my-2">
+              كورس التجارة الالكترونية
+            </h3>
+            <p class="text-lg dark:text-white">
+              تعد لغة PHP من أهم لغات البرمجة في تطوير الويب، إذ تمثل حجر الأساس الذي بنيت عليه ملايين المواقع الإلكترونية حول العالم، بما في ذلك منصات كبرى مثل Facebook
+            </p>
+            <div class="price dark:text-white text-2xl font-semibold mt-5">
+              <span>السعر: 90 $</span>
+            </div>
+            <a href="course.html" class="w-full block text-center text-lg font-semibold bg-red-500 dark:bg-blue-500 py-3 px-3 mt-3 rounded-md text-white cursor-pointer">
+              تفاصيل أكثر
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- الكورس 4 -->
+      <div class="swiper-slide">
+        <div class="relative course bg-white dark:bg-slate-900 rounded-md overflow-hidden transform transition-transform duration-500 ease-in-out hover:-translate-y-2">
+          <div class="absolute bg-red-500 dark:bg-blue-500 px-2 py-1 rounded-md text-white font-semibold">
+            التسويق الالكتروني
+          </div>
+          <div class="course-img w-full h-[200px]">
+            <img src="assets/images/courses/ps&pr.webp" class="w-full h-full object-cover" alt="img">
+          </div>
+          <div class="course-info p-2">
+            <h3 class="text-2xl font-bold dark:text-white text-center my-2">
+              كورس التجارة الالكترونية
+            </h3>
+            <p class="text-lg dark:text-white">
+              تعد لغة PHP من أهم لغات البرمجة في تطوير الويب، إذ تمثل حجر الأساس الذي بنيت عليه ملايين المواقع الإلكترونية حول العالم، بما في ذلك منصات كبرى مثل Facebook
+            </p>
+            <div class="price dark:text-white text-2xl font-semibold mt-5">
+              <span>السعر: 90 $</span>
+            </div>
+            <a href="course.html" class="w-full block text-center text-lg font-semibold bg-red-500 dark:bg-blue-500 py-3 px-3 mt-3 rounded-md text-white cursor-pointer">
+              تفاصيل أكثر
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- أزرار التحكم -->
+    <div class="controls-btns flex gap-6 mt-5 justify-between absolute w-full top-[45%] z-10">
+      <div class="btn-prev w-10 h-10 rounded-full bg-gray-300 flex items-center justify-center text-black dark:text-white dark:bg-gray-600 cursor-pointer" title="right swap">
+        <i class="fa-solid fa-arrow-right text-xl"></i>
+      </div>
+      <div class="btn-next w-10 h-10 rounded-full bg-gray-300 flex items-center justify-center text-black dark:text-white dark:bg-gray-600 cursor-pointer" title="left swap">
+        <i class="fa-solid fa-arrow-left text-xl"></i>
+      </div>
+    </div>
+  </div>
+        </section>
+
+          <!-- ========== End Courses Section ==========  -->   
+
+           <!-- ========== Start FAQ Section ==========  -->   
+          <section class="faqs dark:bg-slate-900 py-10">
+          <h3 class="text-center text-4xl text-blue-500 font-bold mb-4 dark:text-white mt-9"> الأسئلة الشائعة</h3>
+          <p class="text-center w-[90%] md:w-[65%] mx-auto dark:text-white text-lg mb-10">إجابات على الأسئلة الأكثر شيوعاً حول المنصة التعليمية</p>
+          <div class="faq max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center p-4 md:p-0">
+            <div class="faq-info">
+              <div id="accordion-color" data-accordion="collapse" data-active-classes="bg-blue-100 dark:bg-gray-800 text-blue-600 dark:text-white">
+                <h2 id="accordion-color-heading-1">
+                  <button type="button" class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-gray-500 text-xl border border-b-0 border-gray-300 rounded-t-xl mb-1 hover:bg-blue-50 dark:border-gray-700 dark:text-gray-300 dark:bg-slate-700 dark:hover:bg-gray-800 gap-3" data-accordion-target="#accordion-color-body-1" aria-expanded="true" aria-controls="accordion-color-body-1">
+                    <span>ماهي الدورات التي تقدمها المنصة التعليمية ؟</span>
+                    <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
+                    </svg>
+                  </button>
+                </h2>
+                <div id="accordion-color-body-1" class="hidden " aria-labelledby="accordion-color-heading-1">
+                  <div class="p-5 bg-gray-50 border-b-1 dark:border-none border-gray-200 dark:border-gray-700 dark:bg-gray-900">
+                    <p class="mb-2 text-gray-500 dark:text-gray-400"> دورات تدريبية مرنة على الإنترنت لتعليم المشاركين المهارات اللازمة لمجالات العمل التي تشهد رواجًا وإقبالاً متزايدَين، مثل الامان على الانترنت والتسويق الرقمي والتجارة الإلكترونية وإدارة المشاريع وتحليل البيانات وتصميم تجربة المستخدم وتقديم خدمات الدعم الفني في مجال تكنولوجيا المعلومات.</p>
+                  </div>
+                </div>
+                       <h2 id="accordion-color-heading-2">
+                  <button type="button" class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-gray-500 text-xl border border-b-0 border-gray-300 rounded-t-xl mb-1 hover:bg-blue-50 dark:border-gray-700 dark:text-gray-300 dark:bg-slate-700 dark:hover:bg-gray-800 gap-3" data-accordion-target="#accordion-color-body-2" aria-expanded="false" aria-controls="accordion-color-body-2">
+                  <span>هل أحصل على شهادة بعد إنهاء الدورة؟</span>
+                    <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
+                    </svg>
+                  </button>
+                </h2>
+                <div id="accordion-color-body-2" class="hidden" aria-labelledby="accordion-color-heading-2">
+                  <div class="p-5 bg-gray-50 border-b-1 dark:border-none border-gray-200 dark:border-gray-700 dark:bg-gray-900">
+                    <p class="mb-2 text-gray-500 dark:text-gray-400">نعم، ستحصل على شهادة إتمام للدورات التي تنهيها بنجاح، ويمكنك تحميلها من حسابك.</p>
+                  </div>
+                </div>
+                       <h2 id="accordion-color-heading-3">
+                  <button type="button" class="flex items-center justify-between w-full p-5 font-medium rtl:text-right text-gray-500 text-xl border border-b-0 border-gray-300 rounded-t-xl mb-1 hover:bg-blue-50 dark:border-gray-700 dark:text-gray-300 dark:bg-slate-700 dark:hover:bg-gray-800 gap-3" data-accordion-target="#accordion-color-body-3" aria-expanded="false" aria-controls="accordion-color-body-3">
+                      <span>ما هي طرق الدفع المتاحة؟</span>
+                    <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6">
+                      <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5"/>
+                    </svg>
+                  </button>
+                </h2>
+                <div id="accordion-color-body-3" class="hidden" aria-labelledby="accordion-color-heading-3">
+                  <div class="p-5 bg-gray-50 border-b-1 border-gray-200 dark:border-none dark:border-gray-700 dark:bg-gray-900">
+                    <p class="mb-2 text-gray-500 dark:text-gray-400">نوفر عدة خيارات دفع آمنة تشمل:</p>
+                    <ul style=" list-style-type: disc; padding-inline-start:18px; color: #555; ">
+                      <li>البطاقات الائتمانية (فيزا وماستركارد).</li>
+                      <li>مدى (MADA).</li>
+                      <li>التحويل البنكي المباشر (للدورات التي يتطلب دفعها التحويل).</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+           </div>
+            <div class="faq-img flex justify-end mt-8 ">
+              <img src="assets/images/faq.png" width="70%" alt="img">
+            </div>
+          </div>
+        </section>
+
+         <!-- ========== End FAQ Section  ==========  -->   
+         
+         
+         <!-- ========== Start Blog Section  ==========  -->   
+          <section class="blogs bg-gray-200 dark:bg-slate-700 py-40">
+         <h3 class="text-center text-4xl text-blue-500 font-bold mb-6 dark:text-white">أحدث المقالات</h3>
+        <p class="text-center w-[90%] md:w-[65%] mx-auto dark:text-white text-xl">اقرأ أحدث المقالات والمنشورات التقنية، نصائح برمجية، دروس تعليمية وآخر الأخبار في عالم التقنية.</p>
+          <div class="max-w-screen-xl m-auto courses grid grid-cols-1 md:grid-cols-4 mt-10 p-4 md:p-0 gap-5">
+              <div class="blog bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out relative">
+                <div class="absolute bg-red-500 dark:bg-blue-500 px-2 py-1 rounded-md text-white font-semibold">تكنولوجيا</div>
+                <div class="course-img w-full h-[200px]">
+                    <img src="assets/images/courses/PHP.webp" class="w-full h-full object-cover" alt="img">
+                  </div>
+              
+              <div class="blog-info p-2">
+                  <h3 class="text-2xl font-bold dark:text-white text-center my-2">ما هو الذكاء الاصطناعي؟</h3>
+                  <p class="text-lg dark:text-white ">تعد لغة PHP من أهم لغات البرمجة في تطوير الويب، إذ تمثل حجر الأساس الذي بنيت عليه ملايين المواقع الإلكترونية حول العالم، بما في ذلك منصات كبرى مثل Facebook </p>
+                 
+                  <div class="author flex dark:text-white text-2xl font-semibold justify-start gap-3 mt-5 ">
+                      <img src="assets/images/categories/servers.jpg" alt="img" class="object-cover rounded-full" style="width: 50px; height: 50px; " >
+                      <div>
+                          <h3>الكاتب 1</h3>
+                          <span class="text-[14px]"> 2025/06/18 <span>
+                      </div>
+                  </div>
+                 <a href="post.html" class="w-full flex justify-center text-lg  font-semibold bg-red-500 dark:bg-blue-500 py-3 px-3 mt-3 rounded-md text-white cursor-pointer">تابع القراءة...</a>
+              </div>
+              </div>
+              <div class="blog bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out relative">
+                <div class="absolute bg-red-500 dark:bg-blue-500 px-2 py-1 rounded-md text-white font-semibold">أمن سيبراني</div>
+                <div class="course-img w-full h-[200px]">
+                    <img src="assets/images/courses/PHP.webp" class="w-full h-full object-cover" alt="img">
+                  </div>
+              
+              <div class="blog-info p-2">
+                  <h3 class="text-2xl font-bold dark:text-white text-center my-2">الأمن السيبراني في العصر الرقمي.  </h3>
+                  <p class="text-lg dark:text-white ">في عالم تتشابك فيه خيوط التكنولوجيا الرقمية مع كل جانب من جوانب حياتنا اليومية، من المعاملات المالية إلى الرعاية الصحية، ومن البنية التحتية الحيوية إلى التفاعلات الاجتماعية</p>
+                  <div class="author flex dark:text-white text-2xl font-semibold justify-start gap-3 mt-5 ">
+                      <img src="assets/images/categories/servers.jpg" alt="img" class="object-cover rounded-full" style="width: 50px; height: 50px; " >
+                      <div>
+                          <h3>الكاتب 1</h3>
+                          <span class="text-[14px]"> 2025/06/18 <span>
+                      </div>
+                  </div>
+                 <a href="post.html" class="w-full flex justify-center text-lg  font-semibold bg-red-500 dark:bg-blue-500 py-3 px-3 mt-3 rounded-md text-white cursor-pointer">تابع القراءة...</a>
+              </div>
+              </div>
+              <div class="blog bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out relative">
+                <div class="absolute bg-red-500 dark:bg-blue-500 px-2 py-1 rounded-md text-white font-semibold">تحليل بيانات</div>
+                <div class="course-img w-full h-[200px]">
+                    <img src="assets/images/courses/PHP.webp" class="w-full h-full object-cover" alt="img">
+                  </div>
+              
+              <div class="blog-info p-2">
+                  <h3 class="text-2xl font-bold dark:text-white text-center my-2">مفهوم البيانات الضخمة Big Data </h3>
+                  <p class="text-lg dark:text-white ">تتضمن تحليلات البيانات الكبيرة كميات هائلة من البيانات بتنسيقات مختلفة، بما في ذلك البيانات المنظمة وشبه المنظمة وغير المنظمة. تتطلب هذه البيانات المعقدة تقنيات تحليل أكثر تطورًا.</p>
+                 
+                  <div class="author flex dark:text-white text-2xl font-semibold justify-start gap-3 mt-5 ">
+                      <img src="assets/images/categories/servers.jpg" alt="img" class="object-cover rounded-full" style="width: 50px; height: 50px; " >
+                      <div>
+                          <h3>الكاتب 1</h3>
+                          <span class="text-[14px]"> 2025/06/18 <span>
+                      </div>
+                  </div>
+                 <a href="post.html" class="w-full flex justify-center text-lg  font-semibold bg-red-500 dark:bg-blue-500 py-3 px-3 mt-3 rounded-md text-white cursor-pointer">تابع القراءة...</a>
+              </div>
+              </div>
+              <div class="blog bg-white dark:bg-slate-900 rounded-md overflow-hidden hover:translate-1 transition-all ease-in-out relative">
+                <div class="absolute bg-red-500 dark:bg-blue-500 px-2 py-1 rounded-md text-white font-semibold">علوم برمجية</div>
+                <div class="course-img w-full h-[200px]">
+                    <img src="assets/images/courses/PHP.webp" class="w-full h-full object-cover" alt="img">
+                  </div>
+              
+              <div class="blog-info p-2">
+                  <h3 class="text-2xl font-bold dark:text-white text-center my-2">نصائح لتعليم البرمجة للأطفال</h3>
+                  <p class="text-lg dark:text-white ">لنتحدث عن الخطوات العملية والنصائح المناسبة لتعليم البرمجة للأطفال بطريقة مناسبة لعمرهم، وكيف نحببهم بالبرمجة والحواسيب ونجد المواد التعليمية المناسبة لهم.</p>
+                 
+                  <div class="author flex dark:text-white text-2xl font-semibold justify-start gap-3 mt-5 ">
+                      <img src="assets/images/categories/servers.jpg" alt="img" class="object-cover rounded-full" style="width: 50px; height: 50px; " >
+                      <div>
+                          <h3>الكاتب 1</h3>
+                          <span class="text-[14px]"> 2025/06/18 <span>
+                      </div>
+                  </div>
+                 <a href="post.html" class="w-full flex justify-center text-lg  font-semibold bg-red-500 dark:bg-blue-500 py-3 px-3 mt-3 rounded-md text-white cursor-pointer">تابع القراءة...</a>
+              </div>
+              </div>
+            
+          </div>
+      </section>
+         <!-- ========== End Blog Section  ==========  -->   
+         
+         <!-- ========== Start Newsletter Section  ==========  -->   
+
+          <section class="news-letter py-[60px] bg-white dark:bg-slate-900">
+            <div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 p-5 md:p-0">
+              <div class="news-info">
+                <h2 class="text-center text-3xl text-blue-500 font-bold dark:text-white mb-3">الاشتراك في النشرة البريدية</h2>
+                <p class="text-center dark:text-white">تتيح الصفحة للمستخدم الحصول على نشرات ورسائل بريدية، وإبقاءه مطلعاً على آخر الأخبار</p>
+              </div>
+              <div class="news-form flex items-center">
+                <form action="" class="flex w-full gap-4">
+                  <input type="text" class="grow border border-gray-200 px-3 rounded-[6px] dark:placeholder:text-white " placeholder="أدخل البريد الالكتروني للاشتراك">
+                  <button class="btn">اشترك الآن</button>
+                </form>
+              </div>
+            </div>
+          </section>
+
+         <!-- ========== End Newsletter Section  ==========  -->   
+
+
+         <!-- ========== Start Footer Section  ==========  -->   
+         <footer class="footer relative bg-black border-t-red-500 dark:border-t-blue-500 border-3" style="background-image: url(assets/images/footer-bg.png); background-position: center; background-repeat: no-repeat; background-size: contain;">
+              <div class="absolute z-10 w-full h-full bg-[#06051638]"></div>
+            <div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-0 pt-12 relative z-20">
+              <div class="f-section px-5 md:px-0 flex flex-col items-center md:items-start  ">
+                  <a href="index.html" class="flex rtl:space-x-reverse mb-2  ">
+                    <img src="https://flowbite.com/docs/images/logo.svg" class="logo" alt="Logo"/>
+                    <span class="text-2xl font-bold text-white dark:text-white ">المنصة التعليمية</span>
+                  </a>
+                <p class="text-lg text-white dark:text-white leading-8 w-[95%] text-center md:text-right">تضم المنصة العديد من الأدوات التعليمية الإلكترونية التي تدعم عمليات التعليم والتعلم، وتسهم في تحقيق الأهداف التعليمية للمناهج والمقررات، كما تدعم تحقيق المهارات والقيم والمعارف للطلاب والطالبات لتتلاءم مع المتطلبات الرقمية للحاضر والمستقبل.</p>
+              </div>
+
+              <div class="s-section inline-grid justify-center ">
+                <h3 class="text-2xl font-bold text-white dark:text-white">أهم الروابط</h3>
+                <ul class=" justify-center my-1.5 md:my-3">
+                    <li class=""><a href="" class="text-2xl text-white dark:text-white leading-10">الرئيسية</a></li>
+                    <li class=""><a href="" class="text-2xl text-white dark:text-white leading-10">اتصل بنا</a></li>
+                    <li class=""><a href="" class="text-2xl text-white dark:text-white leading-10">الكورسات</a></li>
+                    <li class=""><a href="" class="text-2xl text-white dark:text-white leading-10">المدونة</a></li>
+                  </ul>
+              </div>
+
+              <div class="n-section px-5 md:px-0">
+                  <h3 class="self-center text-2xl font-bold whitespace-nowrap text-white dark:text-white mb-2">النشرة البريدية</h3>
+                    <form action="" class="flex flex-col gap-3">
+                      <input type="email" class="text-white border border-gray-100 px-2 py-1 rounded-[5px] placeholder:text-gray-300  "  placeholder="البريد الالكتروني @">
+                        <button class="btn">اشترك الآن</button>
+                    </form>
+                </div>
+            </div>
+              <div class="relative z-20 max-w-screen-xl mx-auto flex flex-col md:flex-row gap-1 items-center justify-between  border-t-[1px]  border-gray-600 py-2 mt-4 md:mt-0 ">
+                  <p class="text-gray-200">كافة الحقوق محفوظة للمصنة التعليمية&#169;</p>
+                  <p class="text-gray-200">Bowered By MAZEN</p>
+              </div>
+          </footer>
+          <!-- ========== End Footer Section  ==========  -->   
+          <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+          <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
+          <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+          <script src="assets/js/script.js"></script>
+          
+</body>
+</html>
